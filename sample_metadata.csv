@@ -1,0 +1,7 @@
+sample,condition,batch
+sample_1,control,A
+sample_2,control,B
+sample_3,control,A
+sample_4,treated,B
+sample_5,treated,A
+sample_6,treated,B
